@@ -49,7 +49,7 @@ g++ minijuego.cpp -o minijuego.exe
 
 ## Video Pitch
 
-* **Enlace en YouTube:** [Pegar aqui el enlace de YouTube]
+* **Enlace en YouTube:** [https://youtu.be/4vxqgC7lXfA?si=zd13ASi-v_dUb7KH ]
 
 ---
 
